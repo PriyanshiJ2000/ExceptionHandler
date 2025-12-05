@@ -1,0 +1,51 @@
+A reusable, extensible error system with:
+
+Custom error types
+
+Error codes
+
+Error metadata (context)
+
+Wrapping
+
+Stack traces
+
+Unit tests
+
+Clean API to create & classify errors
+
+Functional Requirements
+
+Ability to define custom exceptions using a base type.
+
+Ability to attach metadata (like requestID, customerID, etc.).
+
+Ability to classify errors by:
+
+Code (NOT_FOUND, VALIDATION_FAILED, INTERNAL_ERROR)
+
+Severity (LOW, MEDIUM, HIGH)
+
+Retryable / Non-retryable
+
+Support for error wrapping (errors.Join, fmt.Errorf("%w", ...)).
+
+Ability to extract:
+
+Code
+
+Message
+
+Stack trace
+
+Underlying cause
+
+Non-functional Requirements
+
+Thread-safe (immutable error objects).
+
+Works well with logging systems (structured logs).
+
+Easy testing (using errors.Is / custom predicates).
+
+Minimal allocations (important for SDE-3 level).
